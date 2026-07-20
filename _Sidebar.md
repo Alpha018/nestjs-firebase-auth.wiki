@@ -1,22 +1,22 @@
 ## 🏠 Overview
 
-- [[Home|Home]]
+*   \[\[Home|Home]]
 
 ## 🚀 Getting Started
 
-- [[Installation|Installation]]
-- [[Configuration|Configuration]]
+*   \[\[Installation|Installation]]
+*   \[\[Configuration|Configuration]]
 
 ## 🛠 Usage
 
-- [[Basic Usage|Basic-Usage]]
-- [[Advanced Usage|Advanced-Usage]]
-- [[Decorators|Decorators]]
+*   \[\[Basic Usage|Basic-Usage]]
+*   \[\[Advanced Usage|Advanced-Usage]]
+*   \[\[Decorators|Decorators]]
 
 ## 📚 Guides
 
-- [[Migrations|Migrations]]
+*   \[\[Migrations|Migrations]]
 
 ## 🫂 Community
 
-- [[Contributing|Contributing]]
+*   \[\[Contributing|Contributing]]

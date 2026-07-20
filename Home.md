@@ -4,33 +4,33 @@
 
 ## ✨ Key Features
 
-- **Easy Integration**: Seamlessly integrates with NestJS using a dynamic module.
-- **Role-Based Access Control (RBAC)**: Protect routes based on user roles (e.g., ADMIN, USER).
-- **Custom Claims**: Easily manage and verify custom claims on Firebase users.
-- **Decorators**: Clean and expressive decorators like `@Auth`, `@Roles`, and `@FirebaseUser`.
-- **Flexible Configuration**: Supports both synchronous and asynchronous configuration.
+*   **Easy Integration**: Seamlessly integrates with NestJS using a dynamic module.
+*   **Role-Based Access Control (RBAC)**: Protect routes based on user roles (e.g., ADMIN, USER).
+*   **Custom Claims**: Easily manage and verify custom claims on Firebase users.
+*   **Decorators**: Clean and expressive decorators like `@Auth`, `@Roles`, and `@FirebaseUser`.
+*   **Flexible Configuration**: Supports both synchronous and asynchronous configuration.
 
----
+***
 
 ## 🏠 Overview
 
-- [[Home|Home]]
+*   \[\[Home|Home]]
 
 ## 🚀 Getting Started
 
-- [[Installation|Installation]]
-- [[Configuration|Configuration]]
+*   \[\[Installation|Installation]]
+*   \[\[Configuration|Configuration]]
 
 ## 🛠 Usage
 
-- [[Basic Usage|Basic-Usage]]
-- [[Advanced Usage|Advanced-Usage]]
-- [[Decorators|Decorators]]
+*   \[\[Basic Usage|Basic-Usage]]
+*   \[\[Advanced Usage|Advanced-Usage]]
+*   \[\[Decorators|Decorators]]
 
 ## 📚 Guides
 
-- [[Migrations|Migrations]]
+*   \[\[Migrations|Migrations]]
 
 ## 🫂 Community
 
-- [[Contributing|Contributing]]
+*   \[\[Contributing|Contributing]]
